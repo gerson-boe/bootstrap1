@@ -1,0 +1,40 @@
+.contenedor{
+    background-color: aquamarine;
+    display: grid; /* para usar areas grid */
+    grid-template-columns: 1fr 1fr 1fr; /* esto evita q las cajas se deformen por el tamaño*/
+    grid-template-areas: "cabeza cabeza cabeza"
+                         "caja1  caja1  caja2" 
+                         "footer  footer   footer";
+    height: 100vh;
+}
+.cabeza{
+    grid-area: cabeza;
+    background-color: burlywood;
+
+}
+.caja1{
+    grid-area: caja1;
+    flex-direction: column;
+    height: 100%;
+    background-color: rgb(191, 238, 130);
+    
+}
+.caja2{
+    grid-area: caja2;
+    background-color: rgb(131, 255, 245);
+    
+}
+.footer{
+    grid-area: footer;
+    background-image: url("../imagenes/cute-kawaii-cats-kittens-funny-260nw-2142384337.webp");
+
+}
+.titulo{
+    font-family:  'Orbitron',sans-serif;
+}
+.accordion-button{
+    background-color: darksalmon  !important;
+}
+.accordion{
+    flex: 1; /* hace q el acordion cresca */
+}
